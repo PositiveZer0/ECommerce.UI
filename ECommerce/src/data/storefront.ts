@@ -58,6 +58,16 @@ export const mockResultItems: MockResultItem[] = [
   { id: 'm-offer', title: 'Daily essentials edit', description: 'Selected pieces at a special price', image: menImage, audiences: ['men'], categoryId: 'discounts', keywords: ['sale', 'discounts', 'offer', 'men'] },
   { id: 'k-offer', title: 'Little explorers edit', description: 'Selected pieces at a special price', image: kidsImage, audiences: ['kids'], categoryId: 'discounts', keywords: ['sale', 'discounts', 'offer', 'kids'] },
   { id: 'k-cap', title: 'Weekend cap', description: 'A playful finishing touch', image: kidsImage, audiences: ['kids'], categoryId: 'accessories', keywords: ['kids', 'cap', 'accessories'] },
+  { id: '64a9c2c9-0dc0-4c17-91d1-f04c671a0001', title: 'Памучна тениска', description: 'Класическа тениска от мек памук.', image: '/images/products/women-tshirt.jpg', audiences: ['women'], categoryId: 'clothes', keywords: ['тениска', 't-shirt', 'shirt', 'women'] },
+  { id: '64a9c2c9-0dc0-4c17-91d1-f04c671a0002', title: 'Суичър с качулка', description: 'Удобен суичър за всеки ден.', image: '/images/products/men-hoodie.jpg', audiences: ['men'], categoryId: 'clothes', keywords: ['суичър', 'hoodie', 'men'] },
+  { id: '64a9c2c9-0dc0-4c17-91d1-f04c671a0003', title: 'Прав панталон', description: 'Панталон с удобна права кройка.', image: '/images/products/men-trousers.jpg', audiences: ['men'], categoryId: 'clothes', keywords: ['панталон', 'jeans', 'trousers', 'men'] },
+  { id: '64a9c2c9-0dc0-4c17-91d1-f04c671a0004', title: 'Елегантна черна рокля', description: 'Рокля с изчистена линия.', image: '/images/products/women-dress.jpg', audiences: ['women'], categoryId: 'clothes', keywords: ['рокля', 'dress', 'women'] },
+  { id: '64a9c2c9-0dc0-4c17-91d1-f04c671a0005', title: 'Широк дънков панталон', description: 'Свободен дънков панталон за всеки ден.', image: '/images/products/women-jeans.jpg', audiences: ['women'], categoryId: 'clothes', keywords: ['дънки', 'панталон', 'jeans', 'women'] },
+  { id: '64a9c2c9-0dc0-4c17-91d1-f04c671a0006', title: 'Дамски суичър с качулка', description: 'Мек суичър в ежедневен стил.', image: '/images/products/women-hoodie.jpg', audiences: ['women'], categoryId: 'clothes', keywords: ['суичър', 'hoodie', 'women'] },
+  { id: '64a9c2c9-0dc0-4c17-91d1-f04c671a0007', title: 'Дамско палто', description: 'Палто за прохладните дни.', image: '/images/products/women-coat.jpg', audiences: ['women'], categoryId: 'clothes', keywords: ['палто', 'coat', 'jacket', 'women'] },
+  { id: '64a9c2c9-0dc0-4c17-91d1-f04c671a0008', title: 'Дамски бели кецове', description: 'Леки кецове за ежедневието.', image: '/images/products/women-sneakers.jpg', audiences: ['women'], categoryId: 'shoes', keywords: ['кецове', 'обувки', 'sneakers', 'shoes', 'women'] },
+  { id: '64a9c2c9-0dc0-4c17-91d1-f04c671a0009', title: 'Мъжка бяла тениска', description: 'Класическа тениска с къс ръкав.', image: '/images/products/men-tshirt.jpg', audiences: ['men'], categoryId: 'clothes', keywords: ['тениска', 't-shirt', 'shirt', 'men'] },
+  { id: '64a9c2c9-0dc0-4c17-91d1-f04c671a0010', title: 'Мъжки черни кецове', description: 'Ежедневни кецове в черно.', image: '/images/products/men-sneakers.jpg', audiences: ['men'], categoryId: 'shoes', keywords: ['кецове', 'обувки', 'sneakers', 'shoes', 'men'] },
 ]
 
 const scopedItems = (audienceId: AudienceId) =>

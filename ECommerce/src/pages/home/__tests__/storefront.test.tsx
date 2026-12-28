@@ -69,4 +69,20 @@ describe('modern storefront', () => {
 
     expect(screen.getByRole('heading', { name: 'Aureon Studio collection' })).toBeInTheDocument()
   })
+
+  it('shows the corresponding local sample shoe photos for women and men', async () => {
+    const user = userEvent.setup()
+    renderStorefront()
+
+    await user.click(screen.getByRole('button', { name: 'Open navigation menu' }))
+    await user.click(screen.getByRole('button', { name: 'Shoes' }))
+    expect(screen.getByRole('img', { name: 'Дамски бели кецове' })).toHaveAttribute('src', '/images/products/women-sneakers.jpg')
+
+    await user.click(screen.getByRole('button', { name: 'Open navigation menu' }))
+    await user.click(screen.getByRole('button', { name: 'Men' }))
+    await user.click(screen.getByRole('button', { name: 'Open navigation menu' }))
+    await user.click(screen.getByRole('button', { name: 'Shoes' }))
+    expect(screen.getByRole('img', { name: 'Мъжки черни кецове' })).toHaveAttribute('src', '/images/products/men-sneakers.jpg')
+    expect(screen.queryByRole('img', { name: 'Дамски бели кецове' })).not.toBeInTheDocument()
+  })
 })

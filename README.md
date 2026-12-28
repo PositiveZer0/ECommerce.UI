@@ -4,6 +4,8 @@ React, TypeScript, Vite, and Material UI frontend for the clothing store graduat
 
 The current storefront uses local mock data for audiences, categories, brands, search, and browsing. It does **not yet call the backend**, so the UI can be run on its own. Cart state is currently held in memory.
 
+The women’s and men’s sample products use the same local image paths and product IDs as the backend seed. Images are served from `ECommerce/public/images/products/`; The UI still uses its own mock data until GraphQL integration is implemented.
+
 ## Prerequisites
 
 - Node.js and npm. The current dependencies support Node.js 20.19 or later on the Node 20 line; Node.js 20.20.2 has been used locally. Node.js 20 is out of support, so use a supported compatible Node version where possible.

@@ -28,7 +28,7 @@ const MockResults = ({ activeAudience, view, onBack }: MockResultsProps) => {
       <Box sx={{ display: 'grid', gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 1fr)', lg: 'repeat(3, 1fr)' }, gap: 2, mt: 4 }}>
         {view.items.map((item) => (
           <Box key={item.id} sx={{ border: 1, borderColor: 'divider', minHeight: 280, display: 'flex', flexDirection: 'column' }}>
-            <Box component="img" src={item.image} alt="" sx={{ height: 190, width: '100%', objectFit: 'cover', backgroundColor: 'grey.100' }} />
+            <Box component="img" src={item.image} alt={item.title} sx={{ height: 190, width: '100%', objectFit: 'cover', backgroundColor: 'grey.100' }} />
             <Box sx={{ p: 2 }}>
               <Typography fontWeight={700}>{item.title}</Typography>
               <Typography variant="body2" color="text.secondary">{item.description}</Typography>
